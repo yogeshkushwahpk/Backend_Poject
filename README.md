@@ -41,21 +41,6 @@ Platforms like Medium and Dev.to let visitors read articles, authors write and p
 
 Build **BlogSphere**, a blogging platform with a small admin CMS, using the MERN stack (MongoDB, Express.js, React.js, Node.js). You will build a React frontend, a REST API with JWT authentication, role-based access control and rate limiting, and a MongoDB database with related collections.
 
-### 1.3 What Changed in the Basic Edition
-
-The advanced edition had 62 endpoints. This edition keeps the same project idea but removes topics that go beyond the course.
-
-**Removed (advanced):**
-
-- Forgot password and reset password through email tokens
-- Multer file uploads (use an image URL for cover and avatar instead)
-- DOMPurify and HTML sanitization (React escapes text by default, so render content as plain text)
-- Comment flagging and reporting workflow
-- Trending, related-articles and popular-tags aggregation logic
-- Likers list and bookmark-check helper endpoints
-- Compound unique indexes, virtual populate and aggregation pipelines (use simple `findOne` checks and `countDocuments` instead)
-- Mandatory cloud deployment (now an optional bonus)
-- Debounced live search (a Search button or Enter key is enough)
 
 **Kept (already taught in class):**
 
